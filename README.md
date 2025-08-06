@@ -82,4 +82,4 @@ BM Vishwas
 
 ## License
 
-This project was developed as part of an academic curriculum. All rights reserved by the author.
+This project was developed as part of an freelance project. All rights reserved by the author.

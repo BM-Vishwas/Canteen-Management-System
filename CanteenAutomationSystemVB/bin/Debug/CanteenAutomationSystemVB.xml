@@ -1,0 +1,236 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+CanteenAutomationSystemVB
+</name>
+</assembly>
+<members>
+<member name="T:CanteenAutomationSystemVB.My.Resources.Resources">
+<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member>
+<member name="P:CanteenAutomationSystemVB.My.Resources.Resources.ResourceManager">
+<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member>
+<member name="P:CanteenAutomationSystemVB.My.Resources.Resources.Culture">
+<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member>
+<member name="P:CanteenAutomationSystemVB.My.Resources.Resources.kashipara">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:CanteenAutomationSystemVB.My.Resources.Resources.kashipara1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:CanteenAutomationSystemVB.My.Resources.Resources.kashipara2">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="T:CanteenAutomationSystemVB.autocanteenDataSet">
+<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member>
+<member name="T:CanteenAutomationSystemVB.autocanteenDataSet.order1DataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:CanteenAutomationSystemVB.autocanteenDataSet.order1Row">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:CanteenAutomationSystemVB.autocanteenDataSet.order1RowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:CanteenAutomationSystemVB.autocanteenDataSetTableAdapters.order1TableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:CanteenAutomationSystemVB.autocanteenDataSetTableAdapters.TableAdapterManager">
+<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member>
+<member name="M:CanteenAutomationSystemVB.autocanteenDataSetTableAdapters.TableAdapterManager.UpdateUpdatedRows(CanteenAutomationSystemVB.autocanteenDataSet,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+<summary>
+Update rows in top-down order.
+</summary>
+</member>
+<member name="M:CanteenAutomationSystemVB.autocanteenDataSetTableAdapters.TableAdapterManager.UpdateInsertedRows(CanteenAutomationSystemVB.autocanteenDataSet,System.Collections.Generic.List{System.Data.DataRow})">
+<summary>
+Insert rows in top-down order.
+</summary>
+</member>
+<member name="M:CanteenAutomationSystemVB.autocanteenDataSetTableAdapters.TableAdapterManager.UpdateDeletedRows(CanteenAutomationSystemVB.autocanteenDataSet,System.Collections.Generic.List{System.Data.DataRow})">
+<summary>
+Delete rows in bottom-up order.
+</summary>
+</member>
+<member name="M:CanteenAutomationSystemVB.autocanteenDataSetTableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member>
+<member name="M:CanteenAutomationSystemVB.autocanteenDataSetTableAdapters.TableAdapterManager.UpdateAll(CanteenAutomationSystemVB.autocanteenDataSet)">
+<summary>
+Update all changes to the dataset.
+</summary>
+</member>
+<member name="T:CanteenAutomationSystemVB.autocanteenDataSetTableAdapters.TableAdapterManager.UpdateOrderOption">
+<summary>
+Update Order Option
+</summary>
+</member>
+<member name="T:CanteenAutomationSystemVB.autocanteenDataSetTableAdapters.TableAdapterManager.SelfReferenceComparer">
+<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member>
+<member name="T:CanteenAutomationSystemVB.autocanteenDataSet1">
+<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member>
+<member name="T:CanteenAutomationSystemVB.autocanteenDataSet1.foodDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:CanteenAutomationSystemVB.autocanteenDataSet1.foodRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:CanteenAutomationSystemVB.autocanteenDataSet1.foodRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:CanteenAutomationSystemVB.autocanteenDataSet1TableAdapters.foodTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:CanteenAutomationSystemVB.autocanteenDataSet1TableAdapters.TableAdapterManager">
+<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member>
+<member name="M:CanteenAutomationSystemVB.autocanteenDataSet1TableAdapters.TableAdapterManager.UpdateUpdatedRows(CanteenAutomationSystemVB.autocanteenDataSet1,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+<summary>
+Update rows in top-down order.
+</summary>
+</member>
+<member name="M:CanteenAutomationSystemVB.autocanteenDataSet1TableAdapters.TableAdapterManager.UpdateInsertedRows(CanteenAutomationSystemVB.autocanteenDataSet1,System.Collections.Generic.List{System.Data.DataRow})">
+<summary>
+Insert rows in top-down order.
+</summary>
+</member>
+<member name="M:CanteenAutomationSystemVB.autocanteenDataSet1TableAdapters.TableAdapterManager.UpdateDeletedRows(CanteenAutomationSystemVB.autocanteenDataSet1,System.Collections.Generic.List{System.Data.DataRow})">
+<summary>
+Delete rows in bottom-up order.
+</summary>
+</member>
+<member name="M:CanteenAutomationSystemVB.autocanteenDataSet1TableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member>
+<member name="M:CanteenAutomationSystemVB.autocanteenDataSet1TableAdapters.TableAdapterManager.UpdateAll(CanteenAutomationSystemVB.autocanteenDataSet1)">
+<summary>
+Update all changes to the dataset.
+</summary>
+</member>
+<member name="T:CanteenAutomationSystemVB.autocanteenDataSet1TableAdapters.TableAdapterManager.UpdateOrderOption">
+<summary>
+Update Order Option
+</summary>
+</member>
+<member name="T:CanteenAutomationSystemVB.autocanteenDataSet1TableAdapters.TableAdapterManager.SelfReferenceComparer">
+<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member>
+<member name="T:CanteenAutomationSystemVB.autocanteenDataSet2">
+<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member>
+<member name="T:CanteenAutomationSystemVB.autocanteenDataSet2.foodDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:CanteenAutomationSystemVB.autocanteenDataSet2.foodRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:CanteenAutomationSystemVB.autocanteenDataSet2.foodRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:CanteenAutomationSystemVB.autocanteenDataSet2TableAdapters.foodTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:CanteenAutomationSystemVB.autocanteenDataSet2TableAdapters.TableAdapterManager">
+<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member>
+<member name="M:CanteenAutomationSystemVB.autocanteenDataSet2TableAdapters.TableAdapterManager.UpdateUpdatedRows(CanteenAutomationSystemVB.autocanteenDataSet2,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+<summary>
+Update rows in top-down order.
+</summary>
+</member>
+<member name="M:CanteenAutomationSystemVB.autocanteenDataSet2TableAdapters.TableAdapterManager.UpdateInsertedRows(CanteenAutomationSystemVB.autocanteenDataSet2,System.Collections.Generic.List{System.Data.DataRow})">
+<summary>
+Insert rows in top-down order.
+</summary>
+</member>
+<member name="M:CanteenAutomationSystemVB.autocanteenDataSet2TableAdapters.TableAdapterManager.UpdateDeletedRows(CanteenAutomationSystemVB.autocanteenDataSet2,System.Collections.Generic.List{System.Data.DataRow})">
+<summary>
+Delete rows in bottom-up order.
+</summary>
+</member>
+<member name="M:CanteenAutomationSystemVB.autocanteenDataSet2TableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member>
+<member name="M:CanteenAutomationSystemVB.autocanteenDataSet2TableAdapters.TableAdapterManager.UpdateAll(CanteenAutomationSystemVB.autocanteenDataSet2)">
+<summary>
+Update all changes to the dataset.
+</summary>
+</member>
+<member name="T:CanteenAutomationSystemVB.autocanteenDataSet2TableAdapters.TableAdapterManager.UpdateOrderOption">
+<summary>
+Update Order Option
+</summary>
+</member>
+<member name="T:CanteenAutomationSystemVB.autocanteenDataSet2TableAdapters.TableAdapterManager.SelfReferenceComparer">
+<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member>
+</members>
+</doc>
